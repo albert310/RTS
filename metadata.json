@@ -1,0 +1,5 @@
+{
+  "name": "HexaStrategy 3D",
+  "description": "A 3D RTS game foundation featuring a hexagonal grid system, WASD camera movement, and mouse-controlled viewing angles.",
+  "requestFramePermissions": []
+}
